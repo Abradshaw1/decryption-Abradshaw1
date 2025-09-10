@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "decryption-abradshaw1"
+version = "1.0.0"
+authors = [
+  { name = "Aidan Bradshaw", email = "abradsha@andrew.cmu.edu" },
+]
+description = "A decryption algorithm using MCMC and substitution cipher"
+readme = "README.md"
+requires-python = ">=3.8"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",  # Adjust the license as necessary
+    "Operating System :: OS Independent",
+]
+
+[tool.setuptools.packages.find]
+include = ["decryption_abradshaw1*"]
+
+[project.urls]
+Homepage = "https://github.com/Abradshaw1/decryption-Abradshaw1"
+Issues = "https://github.com/Abradshaw1/decryption-Abradshaw1/issues"
+
+[project.optional-dependencies]
+test = [
+    "pytest",
+]

@@ -1,0 +1,18 @@
+Metadata-Version: 2.1
+Name: decryption-abradshaw1
+Version: 1.0.0
+Summary: A decryption algorithm using MCMC and substitution cipher
+Author-email: Aidan Bradshaw <abradsha@andrew.cmu.edu>
+Project-URL: Homepage, https://github.com/Abradshaw1/decryption-Abradshaw1
+Project-URL: Issues, https://github.com/Abradshaw1/decryption-Abradshaw1/issues
+Classifier: Programming Language :: Python :: 3
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Operating System :: OS Independent
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+Provides-Extra: test
+Requires-Dist: pytest; extra == "test"
+
+# Stat 650 Miniproject
+
+Use this repository to submit your solution for the miniproject. Push your solution to this repository first, then submit the repository using Gradescope.
