@@ -1,3 +1,3 @@
-# Stat 650 Miniproject
+# MCMC decryption
 
-Use this repository to submit your solution for the miniproject. Push your solution to this repository first, then submit the repository using Gradescope.
+Repo for decrypting text using MCMC sampling from scrambled language
